@@ -12,6 +12,8 @@ updates:
       # astro check がまだ TypeScript 7 に対応していないため、大きな版上げは見送る
       - dependency-name: typescript
         update-types: [version-update:semver-major]
+      # 0.10.5 以降で日本語の改行位置が変わる（例：見た／目です）ため、0.10.0 に固定する。上げるときは画面で改行を確かめてから
+      - dependency-name: budoux
   - package-ecosystem: github-actions
     directory: /
     schedule:
